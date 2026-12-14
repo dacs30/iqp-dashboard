@@ -1,5 +1,6 @@
 import React from 'react'
 import '../App.css';
+import clipboardImg from '../clipboard.png';
 import { Typography, Grid } from '@mui/material'
 
 function Conclusion() {
@@ -25,7 +26,7 @@ function Conclusion() {
                     </Grid>
                     <Grid order={{ md: 2, sm: 1, xs: 1 }} style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }} item xs={12} md={6}>
                         <img
-                            src={require('../clipboard.png')}
+                            src={clipboardImg}
                             width='80%'
                             alt="WPI"
                             className='card-image'

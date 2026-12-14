@@ -1,5 +1,6 @@
 import React from 'react'
 import '../App.css';
+import wpiLogo from '../WPI_logo.jpg';
 import { Typography, Card, CardMedia, CardContent, Grid } from '@mui/material'
 
 function WhatIsTheProject() {
@@ -10,7 +11,7 @@ function WhatIsTheProject() {
                 <Grid container spacing={4}>
                     <Grid style={{display:'flex',justifyContent:'center',alignItems:'center'}} item xs={12} md={6}>
                         <img
-                            src={require('../WPI_logo.jpg')}
+                            src={wpiLogo}
                             width='80%'
                             alt="WPI"
                             className='card-image'
